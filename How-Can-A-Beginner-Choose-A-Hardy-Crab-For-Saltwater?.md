@@ -29,16 +29,18 @@ Selecting appropriate tank mates is critical for crab health. Peaceful fish like
 Choosing a hardy crab increases the likelihood of success for beginners in saltwater aquariums. Species like porcelain crabs, emerald crabs, and hermit crabs are resilient, adaptable, and compatible with common reef setups. Maintaining proper tank conditions, providing suitable nutrition, and monitoring health help crabs thrive while coexisting peacefully with other marine life. Observing behavior and making gradual adjustments ensures a stable and vibrant tank. Starting with a hardy crab builds confidence for beginners, laying the foundation for a long-term, successful saltwater aquarium experience.
 #### FAQs
 1. What is the easiest crab for beginners?
+
 Porcelain crabs are highly recommended due to their peaceful nature, adaptability, and simple care requirements.
-
 2. How often should I feed a hardy crab?
-Feed small portions daily or every other day, depending on tank size and crab activity.
 
+Feed small portions daily or every other day, depending on tank size and crab activity.
 3. Can crabs live with fish and corals?
+
 Yes, peaceful species like clownfish, gobies, and corals are compatible. Avoid predatory or aggressive fish.
 
 4. How do I know if my crab is healthy?
-Healthy crabs are active, show vibrant colors, and molt regularly. Stress signs include lethargy or discoloration.
 
+Healthy crabs are active, show vibrant colors, and molt regularly. Stress signs include lethargy or discoloration.
 5. What tank setup works best for hardy crabs?
+
 Include live rock, sand or crushed coral substrate, hiding spots, moderate water flow, and stable water conditions.
